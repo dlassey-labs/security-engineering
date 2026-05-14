@@ -23,7 +23,7 @@
 
 ## 🎯 Mission
 
-This group documents the design, implementation, and automation of
+DL-LABS Security Engineering pillar documents the design, implementation, and automation of
 security controls across the DL-LABS infrastructure platform, including:
 
 - Centralized secrets management
