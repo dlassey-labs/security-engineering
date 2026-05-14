@@ -45,22 +45,6 @@ security controls across the DL-LABS infrastructure platform, including:
 
 ---
 
-```
-╔══════════════════════════════════════════════════════════╗
-║                  ZERO TRUST BOUNDARY                     ║
-║                                                          ║
-║   ┌─────────────────────┐   ┌─────────────────────────┐  ║
-║   │     Wazuh SIEM      │   │    HashiCorp Vault      │  ║
-║   │  Threat Detection   │   │  PKI | Secrets | IAM    │  ║
-║   └─────────────────────┘   └─────────────────────────┘  ║
-║                    │                   │                 ║
-║                    ▼                   ▼                 ║
-║   ┌─────────────────────┐   ┌─────────────────────────┐  ║
-║   │       ZTNA          │   │     Internal CA / PKI   │  ║
-║   │  Identity Access    │   │   mTLS *(planned)*      │  ║
-║   └─────────────────────┘   └─────────────────────────┘  ║
-╚══════════════════════════════════════════════════════════╝
-```
 
 ## 🔑 Security Principles
 
