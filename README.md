@@ -77,11 +77,14 @@ security controls across the DL-LABS infrastructure platform, including:
 
 ## 📁 Repository Structure
 
+```
 SECURITY/
 ├── VAULT/          # Secrets management, PKI engine, AppRole
 ├── PKI/            # Internal CA, certificate templates, HTTPS
 ├── ZTNA/           # Zero Trust architecture, access policies
-└── WAZUH-CONFIG/   # SIEM rules, dashboards, alerting
+├── WAZUH-CONFIG/   # SIEM rules, dashboards, alerting
+└── IDENTITY/       # Entra ID, Keycloak, machine identity (planned)
+```
 
 
 ## 🏗️ Security Architecture
