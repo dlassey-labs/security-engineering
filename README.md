@@ -9,6 +9,17 @@
 <img src="https://img.shields.io/badge/SIEM-005571?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/PKI-2E7D32?style=for-the-badge&logoColor=white"/>
 
+<img src="https://img.shields.io/badge/SECURITY_|_ZERO_TRUST_|_SIEM_|_PKI-005571?style=for-the-badge&logoColor=white"/>
+
+<div align="center">
+
+# 🔐 DL-LABS — Security Engineering
+
+<img src="https://img.shields.io/badge/DL--LABS-1C3557?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/SECURITY_|_ZERO_TRUST_|_SIEM_|_PKI-8B0000?style=for-the-badge&logoColor=white"/>
+
+</div>
+
 ![Vault](https://img.shields.io/badge/HashiCorp_Vault-PKI-FFD814)
 ![Wazuh](https://img.shields.io/badge/Wazuh-SIEM-005571)
 ![mTLS](https://img.shields.io/badge/mTLS-Planned-lightgrey)
@@ -48,19 +59,21 @@ security controls across the DL-LABS infrastructure platform, including:
 
 ---
 
-┌─────────────────────────────────────────────┐
-│              ZERO TRUST BOUNDARY            │
-│                                             │
-│   ┌──────────┐    ┌──────────────────────┐  │
-│   │  Wazuh   │    │   HashiCorp Vault    │  │
-│   │   SIEM   │    │  PKI | Secrets | IAM │  │
-│   └──────────┘    └──────────────────────┘  │
-│                                             │
-│   ┌──────────┐    ┌──────────────────────┐  │
-│   │   ZTNA   │    │   Internal CA / PKI  │  │
-│   │  Access  │    │   mTLS everywhere    │  │
-│   └──────────┘    └──────────────────────┘  │
-└─────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════╗
+║                  ZERO TRUST BOUNDARY                     ║
+║                                                          ║
+║   ┌─────────────────────┐   ┌─────────────────────────┐  ║
+║   │     Wazuh SIEM      │   │    HashiCorp Vault      │  ║
+║   │  Threat Detection   │   │  PKI | Secrets | IAM    │  ║
+║   └─────────────────────┘   └─────────────────────────┘  ║
+║                    │                   │                 ║
+║                    ▼                   ▼                 ║
+║   ┌─────────────────────┐   ┌─────────────────────────┐  ║
+║   │       ZTNA          │   │     Internal CA / PKI   │  ║
+║   │  Identity Access    │   │   mTLS *(planned)*      │  ║
+║   └─────────────────────┘   └─────────────────────────┘  ║
+╚══════════════════════════════════════════════════════════╝
 
 ---
 
@@ -113,19 +126,4 @@ SECURITY/
 | **Transport** | mTLS *(planned)* | Service-to-service encryption |
 
 
-```
-╔══════════════════════════════════════════════════════════╗
-║                  ZERO TRUST BOUNDARY                     ║
-║                                                          ║
-║   ┌─────────────────────┐   ┌─────────────────────────┐  ║
-║   │     Wazuh SIEM      │   │    HashiCorp Vault      │  ║
-║   │  Threat Detection   │   │  PKI | Secrets | IAM    │  ║
-║   └─────────────────────┘   └─────────────────────────┘  ║
-║                    │                   │                 ║
-║                    ▼                   ▼                 ║
-║   ┌─────────────────────┐   ┌─────────────────────────┐  ║
-║   │       ZTNA          │   │     Internal CA / PKI   │  ║
-║   │  Identity Access    │   │   mTLS *(planned)*      │  ║
-║   └─────────────────────┘   └─────────────────────────┘  ║
-╚══════════════════════════════════════════════════════════╝
 ```
