@@ -7,9 +7,15 @@
 <img src="https://img.shields.io/badge/ENGINEERING-0A66C2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/ZERO_TRUST-222222?style=for-the-badge"/>
 
+<img src="https://img.shields.io/badge/DL--LABS-1C3557?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/SECURITY-8B0000?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/ZERO_TRUST-222222?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/SIEM-005571?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/PKI-2E7D32?style=for-the-badge&logoColor=white"/>
+
 ![Vault](https://img.shields.io/badge/HashiCorp_Vault-PKI-FFD814)
 ![Wazuh](https://img.shields.io/badge/Wazuh-SIEM-005571)
-![mTLS](https://img.shields.io/badge/mTLS-Enabled-00AA00)
+![mTLS](https://img.shields.io/badge/mTLS-Planned-lightgrey)
 ![ZTNA](https://img.shields.io/badge/ZTNA-Architecture-8B0000)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 
@@ -98,4 +104,32 @@ SECURITY/
 ├── PKI/            # Internal CA, certificate templates, HTTPS
 ├── ZTNA/           # Zero Trust architecture, access policies
 └── WAZUH-CONFIG/   # SIEM rules, dashboards, alerting
+
+
 ## 🏗️ Security Architecture
+
+| Layer | Component | Role |
+|---|---|---|
+| **Secrets** | HashiCorp Vault | Centralized secrets, PKI engine, AppRole auth |
+| **Detection** | Wazuh SIEM | Threat detection, log analysis, alerting |
+| **Access** | ZTNA | Identity-first access, Zero Trust policies |
+| **Certificates** | Internal CA / PKI | HTTPS everywhere, cert lifecycle |
+| **Transport** | mTLS *(planned)* | Service-to-service encryption |
+
+
+```
+╔══════════════════════════════════════════════════════════╗
+║                  ZERO TRUST BOUNDARY                     ║
+║                                                          ║
+║   ┌─────────────────────┐   ┌─────────────────────────┐  ║
+║   │     Wazuh SIEM      │   │    HashiCorp Vault      │  ║
+║   │  Threat Detection   │   │  PKI | Secrets | IAM    │  ║
+║   └─────────────────────┘   └─────────────────────────┘  ║
+║                    │                   │                 ║
+║                    ▼                   ▼                 ║
+║   ┌─────────────────────┐   ┌─────────────────────────┐  ║
+║   │       ZTNA          │   │     Internal CA / PKI   │  ║
+║   │  Identity Access    │   │   mTLS *(planned)*      │  ║
+║   └─────────────────────┘   └─────────────────────────┘  ║
+╚══════════════════════════════════════════════════════════╝
+```
