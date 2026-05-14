@@ -2,16 +2,6 @@
 
 # 🔐 DL-LABS — Security Engineering
 
-<img src="https://img.shields.io/badge/DL--LABS-1C3557?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/SECURITY-CC0000?style=for-the-badge&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/ZERO_TRUST-222222?style=for-the-badge"/>
-
-
-<img src="https://img.shields.io/badge/SECURITY-8B0000?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/ZERO_TRUST-222222?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/SIEM-005571?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/PKI-2E7D32?style=for-the-badge&logoColor=white"/>
 
 <img src="https://img.shields.io/badge/DL--LABS-1C3557?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/SECURITY-8B0000?style=for-the-badge&logoColor=white"/>
