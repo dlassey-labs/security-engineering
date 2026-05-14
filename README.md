@@ -13,13 +13,6 @@
 
 </div>
 
-![Vault](https://img.shields.io/badge/HashiCorp_Vault-PKI-FFD814)
-![Wazuh](https://img.shields.io/badge/Wazuh-SIEM-005571)
-![mTLS](https://img.shields.io/badge/mTLS-Planned-lightgrey)
-![ZTNA](https://img.shields.io/badge/ZTNA-Architecture-8B0000)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen)
-
-</div>
 
 ---
 
@@ -52,21 +45,22 @@ security controls across the DL-LABS infrastructure platform, including:
 
 ---
 
+```
 ╔══════════════════════════════════════════════════════════╗
 ║                  ZERO TRUST BOUNDARY                     ║
 ║                                                          ║
 ║   ┌─────────────────────┐   ┌─────────────────────────┐  ║
-║   │     Wazuh SIEM      │   │    HashiCorp Vault      │  ║
+║   │     Wazuh SIEM      │   │    HashiCorp Vault       │  ║
 ║   │  Threat Detection   │   │  PKI | Secrets | IAM    │  ║
 ║   └─────────────────────┘   └─────────────────────────┘  ║
-║                    │                   │                 ║
-║                    ▼                   ▼                 ║
+║                    │                   │                  ║
+║                    ▼                   ▼                  ║
 ║   ┌─────────────────────┐   ┌─────────────────────────┐  ║
 ║   │       ZTNA          │   │     Internal CA / PKI   │  ║
 ║   │  Identity Access    │   │   mTLS *(planned)*      │  ║
 ║   └─────────────────────┘   └─────────────────────────┘  ║
 ╚══════════════════════════════════════════════════════════╝
-
+```
 
 ## 🔑 Security Principles
 
