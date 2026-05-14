@@ -4,8 +4,14 @@
 
 <img src="https://img.shields.io/badge/DL--LABS-1C3557?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/SECURITY-CC0000?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/ENGINEERING-0A66C2?style=for-the-badge"/>
+
 <img src="https://img.shields.io/badge/ZERO_TRUST-222222?style=for-the-badge"/>
+
+
+<img src="https://img.shields.io/badge/SECURITY-8B0000?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/ZERO_TRUST-222222?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/SIEM-005571?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/PKI-2E7D32?style=for-the-badge&logoColor=white"/>
 
 <img src="https://img.shields.io/badge/DL--LABS-1C3557?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/SECURITY-8B0000?style=for-the-badge&logoColor=white"/>
@@ -48,7 +54,7 @@ security controls across the DL-LABS infrastructure platform, including:
 | **VAULT** | HashiCorp Vault — secrets management, PKI, dynamic credentials | 🟢 Active |
 | **PKI** | Internal Certificate Authority, HTTPS everywhere, cert lifecycle | 🟢 Active |
 | **ZTNA** | Zero Trust Architecture — identity-first access control | 🟡 In Progress |
-| **WAZUH-CONFIG** | Wazuh SIEM — threat detection, log analysis, alerting | 🟢 Active |
+| **WAZUH-CONFIG** | Wazuh SIEM — threat detection, log analysis, alerting |  🟡 In Progress |
 
 ---
 
