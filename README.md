@@ -38,7 +38,7 @@ security controls across the DL-LABS infrastructure platform, including:
 
 | Project | Description | Status |
 |---|---|---|
-| **VAULT** | HashiCorp Vault — secrets management, PKI, dynamic credentials | 🟢 Active |
+| **[VAULT](https://gitlab.dl.lab/dl-labs/security/vault)** | HashiCorp Vault — secrets management, PKI, dynamic credentials | 🟢 Active| 
 | **PKI** | Internal Certificate Authority, HTTPS everywhere, cert lifecycle | 🟢 Active |
 | **ZTNA** | Zero Trust Architecture — identity-first access control | 🟡 In Progress |
 | **WAZUH** | Wazuh SIEM — threat detection, log analysis, alerting |  🟡 In Progress |
